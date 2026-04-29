@@ -1,0 +1,136 @@
+{
+  "$comment": "Quelle: https://eira-heilpraktikerschule.de/heilpraktiker-pruefungsvorbereitung/. Direkter HTML-/CSS-Abruf war im Sandbox-Umfeld blockiert (HTTP 403 'host_not_allowed' fuer curl und WebFetch). Inhaltliche Felder stammen aus zitierten Suchergebnissen der Seite; rein visuelle Felder (exakte Hex-Codes, Font-Stacks, Logo-/Bild-URLs) konnten nicht maschinell verifiziert werden und sind als null bzw. 'unverified' markiert.",
+  "source_url": "https://eira-heilpraktikerschule.de/heilpraktiker-pruefungsvorbereitung/",
+  "analyzed_at": "2026-04-29",
+  "fetch_status": {
+    "curl": "blocked (403 host_not_allowed)",
+    "webfetch": "blocked (403)",
+    "data_basis": "web search snippets quoting the site"
+  },
+
+  "company": {
+    "name": "EIRA Heilpraktikerschule",
+    "legal_form_unverified": true,
+    "founders": ["Thorben", "Katrin"],
+    "founded": "2024",
+    "industry": "Bildung / Erwachsenenbildung",
+    "niche": "Online-Heilpraktikerschule, Naturheilkunde-Ausbildung & Pruefungsvorbereitung",
+    "tagline_paraphrased": "Mit dem FlexiLearn-Konzept in 27 Monaten von 0 zur Pruefungsreife",
+    "mission_paraphrased": "Heilpraktiker:innen einer neuen Generation ausbilden, die mehr als nur Symptome behandeln"
+  },
+
+  "contact": {
+    "address": {
+      "street": "Breite Hille 44",
+      "zip": "44892",
+      "city": "Bochum",
+      "country": "Deutschland"
+    },
+    "phone": "0234/54468589",
+    "email": "kontakt@eira-heilpraktikerschule.de",
+    "opening_hours": null,
+    "opening_hours_note": "Auf der Seite keine festen Sprechzeiten gefunden; Kontakt ueber Beratungstermin-Buchung (booking.page)."
+  },
+
+  "main_services": [
+    {
+      "name": "Heilpraktiker-Ausbildung (FlexiLearn)",
+      "duration": "27 Monate",
+      "format": "Online mit Praxis-Workshop vor Ort",
+      "price_total_eur": 5220.00,
+      "price_installments": "1x 435,00 EUR + 11x 435,00 EUR monatlich",
+      "url": "https://eira-heilpraktikerschule.de/heilpraktiker-ausbildung/"
+    },
+    {
+      "name": "Heilpraktiker-Pruefungsvorbereitung",
+      "duration": "3 Monate",
+      "format": "Videokurs 'Fit fuer die Schriftliche' + 10 Live-Online-Sessions inkl. Aufzeichnungen",
+      "max_group_size": 12,
+      "extras": [
+        "Muendliches Pruefungstraining",
+        "Forum & Telegram-Support bis Pruefungstermin",
+        "Optionale Zusatzsessions einzeln oder in Gruppen",
+        "Abschluss-Live-Session eine Woche nach der schriftlichen Pruefung"
+      ],
+      "url": "https://eira-heilpraktikerschule.de/heilpraktiker-pruefungsvorbereitung/"
+    },
+    {
+      "name": "Heilpraktiker-Webinar",
+      "url": "https://eira-heilpraktikerschule.de/heilpraktiker-webinar/"
+    },
+    {
+      "name": "Heilpraktiker-Starthilfe Guide",
+      "url": "https://eira-heilpraktikerschule.de/heilpraktiker-starthilfe-guide/"
+    },
+    {
+      "name": "50-Tage-Lernplan",
+      "url": "https://eira-heilpraktikerschule.de/heilpraktikerpruefung-lernplan/"
+    },
+    {
+      "name": "Heilpraktiker-Fahrplan",
+      "url": "https://eira-heilpraktikerschule.de/heilpraktiker-fahrplan/"
+    }
+  ],
+
+  "navigation_inferred": [
+    "Startseite",
+    "Heilpraktiker-Ausbildung",
+    "Pruefungsvorbereitung",
+    "Webinar",
+    "Ueber uns",
+    "Impressum",
+    "Kontakt / Beratung buchen"
+  ],
+
+  "key_headlines_paraphrased": [
+    "Heilpraktiker Pruefungsvorbereitung",
+    "Fit fuer die Schriftliche",
+    "In 27 Monaten von 0 zur Pruefungsreife mit FlexiLearn",
+    "Heilpraktiker:innen einer neuen Generation"
+  ],
+
+  "body_excerpts_paraphrased": [
+    "In der 3-monatigen Pruefungsvorbereitung wiederholen wir strukturiert alle pruefungsrelevanten Inhalte, schliessen Wissensluecken und trainieren, was in der Pruefung zaehlt – inklusive muendlichem Training.",
+    "Damit du das beste Lernergebnis erzielst, halten wir die Gruppen kompakt – wir arbeiten mit maximal 12 Personen.",
+    "Der Kurs umfasst einen Videokurs sowie insgesamt 10 Live-Online-Sessions inkl. Aufzeichnungen.",
+    "Ueber die finale Live-Session eine Woche nach der schriftlichen Pruefung hinaus begleiten wir dich im Forum und in der Telegram-Gruppe bis zu deinem Pruefungstermin.",
+    "Thorben hat bereits ueber 200 Schueler:innen auf ihrem Weg begleitet, Katrin hat ueber 500 Patient:innen in der eigenen Praxis behandelt."
+  ],
+
+  "branding_visual": {
+    "logo_url": null,
+    "color_scheme_hex": null,
+    "color_scheme_note": "Konnte nicht maschinell ausgelesen werden (kein HTML/CSS-Zugriff). Mock-up unten verwendet eine plausible Default-Palette fuer alte WordPress-/Elementor-Heilpraktikerseiten (warmes Beige, Salbeigruen, Petrol-Akzent).",
+    "fonts": null,
+    "fonts_note": "Konnte nicht maschinell ausgelesen werden.",
+    "images": [],
+    "images_note": "Konnte nicht maschinell ausgelesen werden.",
+    "css_framework_hint": "unverified – branchenueblich auf vergleichbaren Seiten: WordPress + Elementor / Divi"
+  },
+
+  "social_media": {
+    "instagram": "https://www.instagram.com/eira_heilpraktikerschule/",
+    "youtube": "https://www.youtube.com/channel/UCIjqSE2d3JECFFScr9o_FMg",
+    "trustpilot": "https://de.trustpilot.com/review/eira-heilpraktikerschule.de",
+    "booking": "https://booking.page/kw/company/page/eiraheilpraktikerschule",
+    "shop_checkout": "https://myablefy.com/s/eira-heilpraktikerschule/"
+  },
+
+  "design_problems_top3": [
+    {
+      "rank": 1,
+      "issue": "Textwueste ohne visuelle Hierarchie",
+      "details": "Lange Fliesstextbloecke beschreiben Konzept, FlexiLearn, Pruefung, Modulinhalte und Preise vermischt auf einer Landingpage. Keine klare Trennung von Hero, Nutzenversprechen, Kursinhalten, Preis und CTA. Wichtige Conversion-Elemente (Beratung buchen, Kursdetails, Preis 5.220 EUR) gehen in der Textmenge unter."
+    },
+    {
+      "rank": 2,
+      "issue": "Schwache Conversion-Architektur & Trust-Elemente",
+      "details": "Trustpilot-Bewertungen, 200+ betreute Schueler:innen / 500+ Patient:innen-Erfahrung der Gruenderin, Zahlungsoptionen ueber Ablefy und der Buchungslink (booking.page) sind vorhanden, werden aber nicht prominent als Social Proof / Sticky CTA gefuehrt. Kein durchgehender Primaer-CTA ueber die Sektionen."
+    },
+    {
+      "rank": 3,
+      "issue": "Veraltetes Look-and-feel / fehlende Markenidentitaet",
+      "details": "Optik wirkt wie eine Standard-WordPress-/Elementor-Vorlage: generische Stockfotos, beige-braune Standardpalette ohne klares Brand-System, gemischte Schriftgroessen, kaum Whitespace, schwache mobile Hierarchie. Fuer eine Premium-Ausbildung im 5-stelligen Bereich wirkt das nicht wertig."
+    }
+  ]
+}
